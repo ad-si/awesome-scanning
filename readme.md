@@ -34,6 +34,7 @@ A curated list of awesome projects to simplify and improve paper scanning.
 
 ## Websites
 
+- [CECO PDF] - Fix a wrong word in a scanned page in the page's own type, and check that nothing else on the page changed.
 - [DIY Book Scanner] - Community of people who build book scanners.
 - [Docutain] - SDK for document & barcode scanning and data capturing.
 - [Eagle Doc] - Invoice and receipt Recognition as a service.
@@ -41,6 +42,7 @@ A curated list of awesome projects to simplify and improve paper scanning.
 - [ScanDoc] - Scan and sign documents, and convert photos into scanned PDF documents.
 
 
+[CECO PDF]: https://cecopdf.com/edit-scanned-pdf
 [DIY Book Scanner]: https://diybookscanner.org
 [Docutain]: https://www.docutain.de/en/default
 [Eagle Doc]: https://www.eagle-doc.com
