@@ -145,12 +145,15 @@ A curated list of awesome projects to simplify and improve paper scanning.
 - [Microsoft Lens] - Trim, enhances, and make photos of whiteboards and documents readable.
 - [Open Camera] - Extensive open source camera app.
 - [PDF-Doc-Scan] - Open source Android PDF document scanning app.
+- [Scanly] - Open source document scanner with offline OCR and PDF tools
+    (optional AI features use a hosted service).
 
 [Adobe Scan]: https://play.google.com/store/apps/details?id=com.adobe.scan.android
 [Google Drive]: https://support.google.com/drive/answer/3145835?co=GENIE.Platform%3DAndroid
 [Microsoft Lens]: https://play.google.com/store/apps/details?id=com.microsoft.office.officelens
 [Open Camera]: https://opencamera.org.uk
 [PDF-Doc-Scan]: https://github.com/LittleTrickster/PDF-Doc-Scan
+[Scanly]: https://github.com/Azyrn/Scanly
 
 
 ## Posts
